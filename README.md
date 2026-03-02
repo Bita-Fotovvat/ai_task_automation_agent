@@ -17,9 +17,14 @@ A secure, modular AI Task Automation Agent in Python that prioritizes control, l
 - `task_agent/llm.py`: OpenAI wrapper.
 
 ## Installation
-```bash
-pip install -r requirements.txt
-```
+1. Clone the repository.
+2. Install dependencies:
+   ```bash
+   pip install openai pydantic
+   ```
+3. Set your OpenAI API key in your environment:
+   - **Windows (PowerShell):** `$env:OPENAI_API_KEY = "your-key-here"`
+   - **Linux/macOS:** `export OPENAI_API_KEY="your-key-here"`
 
 ## Usage
 ```bash
